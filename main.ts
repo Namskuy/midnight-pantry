@@ -15,7 +15,7 @@ if (Math.abs(TUNA_G / PICKLE_G - 3.17) > 0.2 || CHEESE_G / PICKLE_G < 1.2) {
 
 const LINES: string[] = [
   "Midnight Tuna-Pickle Melt — one pan, 9 min, serves 1",
-  "60g tortilla, 95g drained tuna, 40g grated cheddar, 30g chopped pickles, 15g mayonnaise, 5g Dijon, 5ml pickle brine, 5ml oil, pepper. Ratio tuna:cheese:pickle 3:1.3:1 — cheese glues, pickle cuts fat.",
+  "60g tortilla, 95g drained tuna, 40g cheddar, 30g chopped pickles, 15g mayonnaise, 5g Dijon, 5ml pickle brine, 5ml oil, pepper. Ratio tuna:cheese:pickle 3:1.3:1 — cheese glues, pickle cuts fat.",
   "1) Mash tuna, mayo, Dijon, brine, pepper till just bound, not paste; fold in pickles. Liquid pooling? Drain 30 seconds: wet filling steams, never crisps.",
   "2) Oil a cold pan, tortilla flat, filling on one half to 1cm from edge, cheese over, fold, press with a mug 10 seconds.",
   "3) Medium-low 2.5 min till underside deep gold, leopard-spotted, crisp when tapped. Flip, press, 2 min more; lid last 30 seconds to steam-melt centre.",
